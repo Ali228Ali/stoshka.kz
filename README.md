@@ -1,0 +1,1 @@
+# stoshka.kz
